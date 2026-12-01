@@ -1,0 +1,8 @@
+{
+  "name": "TP-OS-Fundamentals-for-Server-World",
+  "packageManager": "yarn@4.18.0",
+  "type": "module",
+  "scripts": {
+    "demo-process": "node ./src_demo_process/server.js"
+  }
+}
