@@ -1,6 +1,7 @@
 ## Description
 
 > - A technical presentation about OS fundamentals in server world with demo.
+> - This focuses only on Process, Threads, and Scheduler.
 
 <br />
 <br />
@@ -15,5 +16,5 @@
 
 ```sh
 # Choose only what you prefer to run.
-yarn demo-process
+make demo-process
 ```
