@@ -1,0 +1,20 @@
+name: PR Check
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+
+jobs:
+  validate-author:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Verify Author
+        if: github.event.pull_request.user.login != 'kenttonino'
+        run: |
+          echo "::error::PR author must be @kenttonino"
+          exit 1
+
+      - name: Valid Author
+        if: github.event.pull_request.user.login == 'kenttonino'
+        run: echo "Author is @kenttonino ✓"
