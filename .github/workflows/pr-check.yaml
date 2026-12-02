@@ -10,6 +10,16 @@ jobs:
   validate-author:
     if: github.event.pull_request.user.login == 'kenttonino'
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
-      - run: echo "PR author is allowed."
+
+      - name: Verify Author
+        if: github.event.pull_request.user.login != 'kenttonino'
+        run: |
+          echo "::error::PR author must be @kenttonino"
+          exit 1
+
+      - name: Valid Author
+        if: github.event.pull_request.user.login == 'kenttonino'
+        run: echo "Author is @kenttonino ✓"
