@@ -1,30 +1,32 @@
 import http from "node:http";
-import route_404 from "./routes/route_404.js"
-import route_info from "./routes/route_info.js"
-import route_async from "./routes/route_async.js"
-import process_details from "./process/details.js"
+import route_404 from "./routes/route_404.js";
+import route_info from "./routes/route_info.js";
+import route_async from "./routes/route_async.js";
+import process_details from "./process/details.js";
 
 const port = 3000;
 
-http.createServer((request, response) => {
-  // -------------------------------------------------------------- //
-  // Should return the default number of threads in a Node program. //
-  // -------------------------------------------------------------- //
-  if (request.method === 'GET' && request.url === '/info') {
-    return route_info(response);
-  }
+http
+  .createServer((request, response) => {
+    // -------------------------------------------------------------- //
+    // Should return the default number of threads in a Node program. //
+    // -------------------------------------------------------------- //
+    if (request.method === "GET" && request.url === "/info") {
+      return route_info(response);
+    }
 
-  // ------------------------------------------------------------------ //
-  // Should trigger the libuv pool and increase the thread count by +4. //
-  // ------------------------------------------------------------------ //
-  if (request.method === 'GET' && request.url === '/async') {
-    return route_async(response);
-  }
+    // ------------------------------------------------------------------ //
+    // Should trigger the libuv pool and increase the thread count by +4. //
+    // ------------------------------------------------------------------ //
+    if (request.method === "GET" && request.url === "/async") {
+      return route_async(response);
+    }
 
-  return route_404(response);
-}).listen(port, () => {
-  // ------------------------------- //
-  //  Obtain the number of threads.  //
-  // ------------------------------- //
-  process_details(port);
-});
+    return route_404(response);
+  })
+  .listen(port, () => {
+    // ------------------------------- //
+    //  Obtain the number of threads.  //
+    // ------------------------------- //
+    process_details(port);
+  });

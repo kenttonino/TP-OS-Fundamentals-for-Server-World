@@ -17,10 +17,11 @@ export default function details(port) {
   //  Obtain the current total memory.                         //
   //  Note memory increase / varies once threads are working.  //
   // --------------------------------------------------------- //
-  const residentSetSize = () => (process.memoryUsage.rss() / 1024 / 1024).toFixed(1);
+  const residentSetSize = () =>
+    (process.memoryUsage.rss() / 1024 / 1024).toFixed(1);
 
   console.log(`Process ID: ${pid}`);
-  console.log(`Process Threads: ${threads}`)
-  console.log(`Process Total Memory: ${residentSetSize()} MB`)
-  console.log(`Server Port: ${port}`)
+  console.log(`Process Threads: ${threads}`);
+  console.log(`Process Total Memory: ${residentSetSize()} MB`);
+  console.log(`Server Port: ${port}`);
 }

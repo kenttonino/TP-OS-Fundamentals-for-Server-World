@@ -1,5 +1,8 @@
 .PHONY: demo-process
 
+format:
+	yarn format
+
 demo-process:
 	clear
 	yarn demo-process

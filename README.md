@@ -9,8 +9,6 @@
 <br />
 <br />
 
-
-
 ## Local Development
 
 > - Install [btop](https://github.com/aristocratos/btop) to investigate the process and threads.

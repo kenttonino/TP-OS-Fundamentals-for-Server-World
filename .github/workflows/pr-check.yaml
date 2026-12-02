@@ -1,20 +1,20 @@
 name: PR Check
 
 on:
+  push:
+    branches: [master]
   pull_request:
     types: [opened, synchronize, reopened]
 
 jobs:
-  validate-author:
+  format:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Verify Author
-        if: github.event.pull_request.user.login != 'kenttonino'
-        run: |
-          echo "::error::PR author must be @kenttonino"
-          exit 1
-
-      - name: Valid Author
-        if: github.event.pull_request.user.login == 'kenttonino'
-        run: echo "Author is @kenttonino ✓"
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx prettier --check .

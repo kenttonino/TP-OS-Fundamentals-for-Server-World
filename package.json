@@ -4,6 +4,10 @@
   "type": "module",
   "scripts": {
     "demo-process": "node ./src_demo_process/server.js",
-    "demo-threads": "node ./src_demo_threads/server.js"
+    "demo-threads": "node ./src_demo_threads/server.js",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "prettier": "^3.10.1"
   }
 }
