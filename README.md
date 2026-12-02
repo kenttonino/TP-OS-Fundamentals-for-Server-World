@@ -2,7 +2,8 @@
 
 > - A technical presentation about OS fundamentals in server world with demo.
 > - This focuses only on Process, Threads, and Scheduler.
-> - This is Node runtime environment focus only, but the OS concepts should apply in Go, Python, C/C++, Rust, etc.
+> - The demo is Node runtime environment focus only.
+> - But the OS concepts should apply in Go, Python, C/C++, Rust, etc.
 
 <br />
 <br />
