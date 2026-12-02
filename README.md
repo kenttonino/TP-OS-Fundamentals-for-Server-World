@@ -2,6 +2,7 @@
 
 > - A technical presentation about OS fundamentals in server world with demo.
 > - This focuses only on Process, Threads, and Scheduler.
+> - This is Node runtime environment focus only, but the OS concepts should apply in Go, Python, C/C++, Rust, etc.
 
 <br />
 <br />
@@ -12,10 +13,15 @@
 ## Local Development
 
 > - Install [btop](https://github.com/aristocratos/btop) to investigate the process and threads.
-> - Run the following program.
+> - Run the following program, choose only what you preferred..
 
 ```sh
-# Choose only what you prefer to run.
+# Run the demo process program.
 make demo-process
+curl localhost:3000
+
+# Run the demo threads program.
 make demo-threads
+curl localhost:3000/info
+curl localhost:3000/async
 ```
