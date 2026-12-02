@@ -17,4 +17,5 @@
 ```sh
 # Choose only what you prefer to run.
 make demo-process
+make demo-threads
 ```
