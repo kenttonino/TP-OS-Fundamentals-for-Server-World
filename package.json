@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "demo-process": "node ./src_demo_process/server.js",
-    "demo-threads": "node ./src_demo_threads/server.js"
+    "demo-threads": "node ./src_demo_threads/server.js",
+    "demo-worker-threads": "node ./src_demo_worker_threads/server.js"
   }
 }
