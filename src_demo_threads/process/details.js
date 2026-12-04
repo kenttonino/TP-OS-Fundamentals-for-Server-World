@@ -23,4 +23,5 @@ export default function details(port) {
   console.log(`Process Threads: ${threads}`)
   console.log(`Process Total Memory: ${residentSetSize()} MB`)
   console.log(`Server Port: ${port}`)
+  console.log('Demo: Threads')
 }
