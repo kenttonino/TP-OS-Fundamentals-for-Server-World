@@ -20,10 +20,11 @@ http.createServer((request, response) => {
   // Should trigger the libuv pool and increase the thread count by +4. //
   // ------------------------------------------------------------------ //
   if (request.method === "GET" && request.url === "/async") {
-    Logger.route('GET', "/async");
+    Logger.route("GET", "/async");
     return route_async(response);
   }
 
+  Logger.error("Route Not Found");
   return route_404(response);
 }).listen(port, () => {
   // ------------------------------- //
