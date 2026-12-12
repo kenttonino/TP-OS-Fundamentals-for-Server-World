@@ -6,3 +6,6 @@ demo-process:
 
 demo-threads:
 	yarn demo-threads
+
+demo-worker-threads:
+	yarn demo-worker-threads

@@ -1,5 +1,3 @@
-import list_threads from "../threads/list.js"
-
 // @ts-check
 /**
  * @param {import('node:http').ServerResponse} response
