@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import Logger from "../../utils/logger.js"
 
 export default function list() {
   return fs.readdirSync(`/proc/${process.pid}/task`).flatMap((taskId) => {
@@ -7,7 +8,8 @@ export default function list() {
       const stat = fs.readFileSync(`/proc/${process.pid}/task/${taskId}/stat`, 'utf8');
       const state = stat.slice(stat.lastIndexOf(')') + 2).split(' ')[0];
       return [{ taskId: Number(taskId), name, state}];
-    } catch {
+    } catch (error) {
+      Logger.error(error.message);
       return [];
     }
   })
