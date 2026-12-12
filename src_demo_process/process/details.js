@@ -1,4 +1,5 @@
 import fs from "node:fs";
+import Logger from "../../utils/logger.js"
 
 // @ts-check
 /**
@@ -19,9 +20,9 @@ export default function details(port) {
   // --------------------------------------------------------- //
   const residentSetSize = () => (process.memoryUsage.rss() / 1024 / 1024).toFixed(1);
 
-  console.log(`Process ID: ${pid}`);
-  console.log(`Process Threads: ${threads}`)
-  console.log(`Process Total Memory: ${residentSetSize()} MB`)
-  console.log(`Server Port: ${port}`)
-  console.log('Demo: Process')
+  Logger.info(`Process ID: ${pid}`);
+  Logger.info(`Process Threads: ${threads}`)
+  Logger.info(`Process Total Memory: ${residentSetSize()} MB`)
+  Logger.info(`Server Port: ${port}`)
+  Logger.info('Demo: Process')
 }
