@@ -1,6 +1,7 @@
 ## Description
 
 > - A technical presentation about OS fundamentals in server world with demo.
+> - I presented this infront of engineering team during our [Aphex](https://www.aphex.co/) workshop last December 04.
 > - This focuses only on Process, Threads, and Scheduler.
 > - The demo is Node runtime environment focus only.
 > - But the OS concepts should apply in Go, Python, C/C++, Rust, etc.
