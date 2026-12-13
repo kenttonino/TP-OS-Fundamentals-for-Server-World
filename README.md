@@ -17,7 +17,7 @@
 > - Sadly, I coded this Debian Linux, so not sure if this will work in MacOS/Windows.
 > - Take note, the number of threads might vary depending on the operating systems.
 > - Install [btop](https://github.com/aristocratos/btop) to investigate the process and threads.
-> - Run the following program, choose only what you preferred..
+> - Run the following program, choose only one that you want to observed and investigate.
 
 ```sh
 # Run the demo process program.
