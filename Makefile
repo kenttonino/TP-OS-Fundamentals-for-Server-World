@@ -1,4 +1,4 @@
-.PHONY: demo-process
+.PHONY: demo-process demo-threads demo-worker-threads demo-cluster
 
 demo-process:
 	clear
