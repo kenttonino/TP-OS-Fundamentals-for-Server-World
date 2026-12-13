@@ -1,4 +1,4 @@
-import list_threads from "../threads/list.js"
+import threads_list from "../threads/threads_list.js"
 
 // @ts-check
 /**
@@ -7,7 +7,7 @@ import list_threads from "../threads/list.js"
 export default function route_info(
   response
 ) {
-  const threads = list_threads();
+  const threads = threads_list();
   response.writeHead(200, { 'Content-Type': 'application/json' });
   return response.end(JSON.stringify({ count: threads.length, threads }, null, 2) + '\n');
 }
