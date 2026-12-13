@@ -13,6 +13,7 @@
 
 ## Local Development
 
+> - Sadly, I coded this Debian Linux, so not sure if this will work in MacOS/Windows.
 > - Install [btop](https://github.com/aristocratos/btop) to investigate the process and threads.
 > - Run the following program, choose only what you preferred..
 
