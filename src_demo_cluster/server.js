@@ -3,6 +3,9 @@ import process from "node:process"
 import http from "node:http"
 import { availableParallelism } from "node:os"
 import Logger from "../utils/logger.js"
+import process_details from "./process/process_details.js"
+
+const port = 3000;
 
 if (cluster.isPrimary) {
   Logger.info(`Primary process ${process.pid} is running.`);
@@ -16,8 +19,7 @@ if (cluster.isPrimary) {
     Logger.info(`Worker ${worker.process.pid} died.`);
   })
 } else {
-  http.createServer((_, response) => {
-    response.writeHead(200);
-    response.end("Hello world \n");
-  }).listen(8000);
+  http.createServer((_, response) => response.end()).listen(port, () => {
+    process_details(port);
+  })
 }

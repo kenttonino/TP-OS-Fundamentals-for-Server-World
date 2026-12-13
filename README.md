@@ -35,4 +35,8 @@ curl localhost:3000/async
 make demo-worker-threads
 curl localhost:3000/info
 curl localhost:3000/worker
+
+# Run the demo cluster.
+# Check the btop and you will see multiple instances of your node based on the number of CPU core you have.
+make demo-cluster
 ```
