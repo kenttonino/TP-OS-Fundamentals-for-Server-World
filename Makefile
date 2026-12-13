@@ -9,3 +9,6 @@ demo-threads:
 
 demo-worker-threads:
 	yarn demo-worker-threads
+
+demo-cluster:
+	yarn demo-cluster
