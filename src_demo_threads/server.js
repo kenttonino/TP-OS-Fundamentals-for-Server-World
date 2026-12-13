@@ -2,7 +2,7 @@ import http from "node:http";
 import route_404 from "./routes/route_404.js"
 import route_info from "./routes/route_info.js"
 import route_async from "./routes/route_async.js"
-import process_details from "./process/details.js"
+import process_details from "./process/process_details.js"
 import Logger from "../utils/logger.js"
 
 const port = 3000;

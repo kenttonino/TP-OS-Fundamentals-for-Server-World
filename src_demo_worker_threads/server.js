@@ -1,6 +1,6 @@
 import http from "node:http";
 import route_404 from "./routes/route_404.js"
-import process_details from "./process/details.js"
+import process_details from "./process/process_details.js"
 import route_info from "./routes/route_info.js"
 import route_worker from "./routes/route_worker.js"
 import Logger from "../utils/logger.js"
