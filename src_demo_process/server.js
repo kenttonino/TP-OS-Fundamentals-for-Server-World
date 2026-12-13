@@ -1,5 +1,5 @@
 import http from "node:http"
-import process_details from "./process/details.js"
+import process_details from "./process/process_details.js"
 
 const port = 3000
 

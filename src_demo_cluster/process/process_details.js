@@ -24,5 +24,5 @@ export default function process_details(port) {
   Logger.info(`Process Threads: ${threads}`)
   Logger.info(`Process Total Memory: ${residentSetSize()} MB`)
   Logger.info(`Server Port: ${port}`)
-  Logger.info('Demo: Process')
+  Logger.info('Demo: Cluster')
 }

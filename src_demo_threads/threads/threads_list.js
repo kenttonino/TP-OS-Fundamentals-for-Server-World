@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import Logger from "../../utils/logger.js"
 
-export default function list() {
+export default function threads_list() {
   return fs.readdirSync(`/proc/${process.pid}/task`).flatMap((taskId) => {
     try {
       const name = fs.readFileSync(`/proc/${process.pid}/task/${taskId}/comm`, 'utf8').trim();

@@ -5,7 +5,7 @@ import Logger from "../../utils/logger.js"
 /**
  * @param number port
  */
-export default function details(port) {
+export default function process_details(port) {
   const pid = process.pid;
 
   // ------------------------------- //
@@ -24,5 +24,5 @@ export default function details(port) {
   Logger.info(`Process Threads: ${threads}`)
   Logger.info(`Process Total Memory: ${residentSetSize()} MB`)
   Logger.info(`Server Port: ${port}`)
-  Logger.info('Demo: Worker Threads')
+  Logger.info('Demo: Threads')
 }
