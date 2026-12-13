@@ -1,6 +1,7 @@
 ## Description
 
 > - A technical presentation about OS fundamentals in server world with demo.
+> - I presented this infront of engineering team during our [Aphex](https://www.aphex.co/) workshop last December 04.
 > - This focuses only on Process, Threads, and Scheduler.
 > - The demo is Node runtime environment focus only.
 > - But the OS concepts should apply in Go, Python, C/C++, Rust, etc.
@@ -13,6 +14,8 @@
 
 ## Local Development
 
+> - Sadly, I coded this Debian Linux, so not sure if this will work in MacOS/Windows.
+> - Take note, the number of threads might vary depending on the operating systems.
 > - Install [btop](https://github.com/aristocratos/btop) to investigate the process and threads.
 > - Run the following program, choose only what you preferred..
 
@@ -25,4 +28,11 @@ curl localhost:3000
 make demo-threads
 curl localhost:3000/info
 curl localhost:3000/async
+
+# Run the demo worker threads.
+# If you run first /info it will show 9 threads.
+# If you run next the /worker it will show 11 threads.
+make demo-worker-threads
+curl localhost:3000/info
+curl localhost:3000/worker
 ```
