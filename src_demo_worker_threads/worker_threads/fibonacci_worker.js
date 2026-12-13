@@ -1,7 +1,7 @@
 import { Worker, isMainThread } from "node:worker_threads"
 
 /**
- * @param {Number} num
+ * @param {number} num
  */
 export function fibonacci_worker(num) {
   const cwd = process.cwd();
